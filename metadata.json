@@ -1,0 +1,6 @@
+{
+  "name": "ก๋วยเตี๋ยวไผ่ทอง — สั่งอาหารออนไลน์",
+  "description": "ระบบสั่งก๋วยเตี๋ยวออนไลน์ ร้านก๋วยเตี๋ยวไผ่ทอง โดย นายไผ่ทอง ราษีทอง ตลาดนัดโรงเรียน / ชุมชนใกล้เคียง อร่อย สดใหม่ ใส่ใจทุกชาม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
